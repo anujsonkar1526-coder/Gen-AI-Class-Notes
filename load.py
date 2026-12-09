@@ -8,5 +8,5 @@ def load_pdf(path):
     return text
 
 if __name__=="__main__":
-    text=load_pdf("/Users/anujsonkar/Desktop/Gen AI /Basic/Lec-01/sample.pdf/epa_sample_letter_sent_to_commissioners_dated_february_29_2015.pdf")
+    text=load_pdf("sample.pdf/document.pdf")
     print(text[0:300])    

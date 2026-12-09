@@ -16,6 +16,6 @@ def build_vector_store(chunks):
     return vector_store  
 
 if __name__=="__main__":
-    chunks=split_text(load_pdf("/Users/anujsonkar/Desktop/Gen AI /Basic/Lec-01/sample.pdf/epa_sample_letter_sent_to_commissioners_dated_february_29_2015.pdf"))
+    chunks=split_text(load_pdf("sample.pdf/document.pdf"))
     vector_store=build_vector_store(chunks)
     print(vector_store)
