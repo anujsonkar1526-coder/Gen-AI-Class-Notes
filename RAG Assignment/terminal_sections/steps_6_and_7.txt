@@ -1,0 +1,23 @@
+========== STEP 6: RETRIEVE (HYBRID SEARCH) ==========
+Question: I am going home for a week. Can I get money back for meals?
+Rank | Chunk id | Page | Dense rank | BM25 rank | RRF score
+1    | p2_c04   | 2    | 3          | 1         | 0.0323
+2    | p2_c02   | 2    | 2          | 2         | 0.0323
+3    | p2_c03   | 2    | 1          | -         | 0.0164
+
+========== STEP 7: ANSWERS ==========
+Q1: What time do the hostel gates close on a Saturday?
+A1: Section 1: Rooms and Timings Hostel gates close at 10:30 pm on weekdays and at 11:30 pm on Saturdays and Sundays. Students returning after closing time must sign the late-entry register at the security desk.  [page 1]
+Sources: p1_c00, p1_c01, p2_c03
+Refused: NO (top score 0.83, threshold 0.3)
+----------
+Q2: Can I keep an electric kettle in my room?
+A2: Section 3: Rules and Safety Electric kettles, heaters and induction cooktops are not allowed in rooms. They will be confiscated and a fine of Rs 1,000 will be charged.  [page 3]
+Sources: p3_c05, p1_c01, p3_c06
+Refused: NO (top score 0.60, threshold 0.3)
+----------
+Q3 (out of scope): What is the placement record of the college?
+A3: I couldn't find this in the document.
+Sources: p2_c04, p1_c00, p1_c01
+Refused: YES (top score 0.23, threshold 0.3)
+----------

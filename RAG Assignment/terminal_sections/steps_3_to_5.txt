@@ -1,0 +1,23 @@
+========== STEP 3: CHUNK (SEMANTIC) ==========
+Method: Semantic Chunking (split where similarity between neighbouring sentences drops)
+Parameters: model=all-MiniLM-L6-v2, similarity_threshold=0.3, min_chars=120, max_chars=700, never across pages
+Number of chunks: 8
+Chunk length (characters): min 120 | avg 185 | max 305
+--- Sample chunk 1 ---
+id: p1_c00 | metadata: page 1
+Section 1: Rooms and Timings Hostel gates close at 10:30 pm on weekdays and at 11:30 pm on Saturdays and Sundays. Students returning after closing time must sign the late-entry register at the security desk.
+--- Sample chunk 2 ---
+id: p1_c01 | metadata: page 1
+Each room is shared by two students. Room changes are allowed only once per semester, through a written request to the hostel warden. Guests may visit only in the common lounge, between 4 pm and 8 pm. Guests are not allowed inside student rooms at any time.
+
+========== STEP 4: EMBED ==========
+Model: sentence-transformers/all-MiniLM-L6-v2 (SBERT)
+Embedding dimension: 384
+Vectors created: 8
+Time taken: 0.03 s
+
+========== STEP 5: VECTOR STORE ==========
+Store: ChromaDB
+Collection / index name: hostel_handbook
+Vectors stored: 8
+Distance metric: cosine

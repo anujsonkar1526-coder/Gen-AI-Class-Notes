@@ -1,0 +1,43 @@
+========== STEP 0: RUN INFO ==========
+Student / team : Sample Student (R-000)
+Document       : hostel_handbook_scanned.pdf
+Python version : 3.9.6
+Libraries      : pymupdf==1.26.5, pytesseract==0.3.13, sentence-transformers==5.1.2, chromadb==1.5.9, rank-bm25==0.2.2
+OCR engine     : Tesseract 5.5.5
+LLM used       : none (best passage returned as the answer)
+Run started    : 2026-12-11 15:03:02 IST
+
+========== STEP 1: LOAD & EXTRACT (IMAGE TO TEXT) ==========
+File: hostel_handbook_scanned.pdf
+Pages loaded: 3
+Page | Text layer chars | Images | OCR chars | Method
+1    | 0                | 1      | 560       | OCR (Tesseract, 300 dpi)
+2    | 0                | 1      | 661       | OCR (Tesseract, 300 dpi)
+3    | 0                | 1      | 548       | OCR (Tesseract, 300 dpi)
+Total characters: 1769
+
+========== STEP 2: CLEAN ==========
+Characters before cleaning: 1769
+Characters after cleaning : 1493
+Method                    | Count
+Whitespace Removal        | 13
+Header and Footer Removal | 6
+Page Number Removal       | 3
+Duplicate Text Removal    | 0
+Text Normalization        | 0
+--- Sample BEFORE (page 1, first 300 characters) ---
+GREENFIELD COLLEGE | Hostel Handbook 2026-27
+
+Section 1: Rooms and Timings
+
+Hostel gates close at 10:30 pm on weekdays and at 11:30 pm on Saturdays
+and Sundays. Students returning after closing time must sign the late-entry
+register at the security desk.
+
+Each room is shared by two students. Room ch
+--- Sample AFTER (page 1, first 300 characters) ---
+Section 1: Rooms and Timings
+
+Hostel gates close at 10:30 pm on weekdays and at 11:30 pm on Saturdays and Sundays. Students returning after closing time must sign the late-entry register at the security desk.
+
+Each room is shared by two students. Room changes are allowed only once per semester, thro

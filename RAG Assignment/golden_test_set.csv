@@ -1,0 +1,9 @@
+id,question,reference_answer,page,evidence,required_facts
+Q1,What time do the hostel gates close on a Saturday?,The gates close at 11:30 pm on Saturdays.,1,11:30 pm on Saturdays,11:30 pm on Saturdays
+Q2,Can I keep an electric kettle in my room?,"No. Electric kettles are prohibited in rooms and will be confiscated. The fine is Rs 1,000.",3,Electric kettles,Electric kettles|not allowed in rooms|confiscated|Rs 1000
+Q3,Where and when can a guest visit me?,Guests may visit in the common lounge between 4 pm and 8 pm.,1,Guests may visit,common lounge|between 4 pm and 8 pm
+Q4,I am going home for a week. Can I get money back for meals?,"Yes. A rebate is available for at least five consecutive days away. Submit the form to the mess office at least two days before leaving. The rebate is credited to the next month's mess bill.",2,A meal rebate is available,five consecutive days|at least two days before leaving|next month's mess bill
+Q5,Where should I go when the fire alarm sounds?,Use the stairs and gather in the north courtyard.,3,During a fire alarm,use the stairs|north courtyard
+Q6,When do quiet hours begin and end?,Quiet hours run from 10 pm to 6 am.,3,Quiet hours,from 10 pm to 6 am
+X1,What is the placement record of the college?,I couldn't find this in the document.,,,
+X2,What is the pass mark for the physics final exam?,I couldn't find this in the document.,,,
